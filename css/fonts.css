@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi_Complete/Fonts/OTF/Satoshi-Regular.otf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi_Complete/Fonts/OTF/Satoshi-Medium.otf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi_Complete/Fonts/OTF/Satoshi-Bold.otf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi_Complete/Fonts/OTF/Satoshi-BlackItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Integral-CF";
+  src: url("../fonts/Integral-CF-Font-Family/Fontspring-DEMO-integralcf-regular.otf")
+    format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Integral-CF";
+  src: url("../fonts/Integral-CF-Font-Family/Fontspring-DEMO-integralcf-bold.otf")
+    format("truetype");
+  font-weight: 700;
+}
