@@ -159,11 +159,11 @@ input:focus {
 .shop-now {
   background-color: #f2f0f1;
   background-image: url("../IMG/shop-now-img.png");
-
   height: 663px;
-  background-size: contain;
+  background-size: auto auto;
   background-repeat: no-repeat;
   background-position: center;
+
 }
 
 .bling-icon-large {
@@ -179,7 +179,7 @@ input:focus {
 .shop-now .spacer {
   position: relative;
   padding-top: 103px;
-  padding-bottom: 116px;
+  /* padding-bottom: 116px; */
 }
 .shop-now .shop-now-header {
   width: 577px;
@@ -190,7 +190,8 @@ input:focus {
   line-height: 64px;
 }
 .shop-now .decs {
-  margin: 32px 0px;
+  padding-top: 32px;
+  margin-bottom: 32px;
   width: 545px;
   line-height: 22px;
   font-weight: 400;
@@ -202,7 +203,7 @@ input:focus {
   font-weight: 500;
   padding: 16px 54px;
   border-radius: 62px;
-  margin-bottom: 45px;
+  margin-bottom: 48px;
 }
 
 .shop-now .state {
@@ -239,6 +240,11 @@ input:focus {
   font-weight: 600;
   color: #000000;
   font-size: 4rem;
+}
+.shop-now .state span{
+  color: #00000099;
+  font-weight: 400;
+  line-height: 22px;
 }
 .background-img {
   position: absolute;
